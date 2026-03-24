@@ -13,7 +13,8 @@ This repository resolves these bottlenecks by introducing a custom sensor-integr
 ## Demonstration
 
 *(Watch the custom LiDAR integration mapped to RViz2 while navigating via the asynchronous teleop node)*
-[rob2.webm](https://github.com/user-attachments/assets/2c089edc-1042-4944-bf7d-201042f2dec2)
+<video src="https://github.com/user-attachments/assets/2c089edc-1042-4944-bf7d-201042f2dec2" controls="controls" muted="muted" style="max-width: 100%;">
+</video>
 
 
 
