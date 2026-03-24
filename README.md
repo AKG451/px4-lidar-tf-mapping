@@ -130,21 +130,6 @@ python3 teleop_pure.py
 
 ---
 
-## Next Steps
-
-1. Ensure filenames:
-   - `teleop_pure.py`
-   - `obstacle.world`
-   - `lidar.sdf`
-
-2. Push to GitHub  
-
-3. Add demo video (`rob2.webm`)  
-
-4. Add to LinkedIn  
-
----
-
 ## Highlights
 
 - MAVLink control via pymavlink  
